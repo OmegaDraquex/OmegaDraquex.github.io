@@ -4,23 +4,31 @@
         <a href="/"><img class="nav-mini-me" src="/assets/cutephotoofa3dprintedmulticolorfigurineofmenexttoandthesameheightasaAAbattery.jpg" alt="Mini-me figurine icon">{{site.name}}</a>
     </div>
 
-    <!-- Desktop Menu -->
-    <div class="right desktop-nav">
-        <a href="/">
-            <span>Home</span>
-        </a>
-        <a href="/projects/">
-            <span>Projects</span>
-        </a>
-        <a href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">
-            <span>Resume</span>
-        </a>
-    </div>
+    <div class="nav-right-group">
+        <!-- Desktop Menu -->
+        <div class="right desktop-nav">
+            <a href="/">
+                <span>Home</span>
+            </a>
+            <a href="/projects/">
+                <span>Projects</span>
+            </a>
+            <a href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">
+                <span>Resume</span>
+            </a>
+        </div>
 
-    <!-- Mobile Menu Button -->
-    <button class="menu-toggle" aria-label="Toggle menu">
-        <i class="fa fa-bars fa-2x"></i>
-    </button>
+        <!-- Theme Toggle (visible on desktop & mobile) -->
+        <button type="button" class="theme-toggle" aria-label="Switch to light mode" title="Switch to light mode">
+            <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
+            <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+        </button>
+
+        <!-- Mobile Menu Button -->
+        <button type="button" class="menu-toggle" aria-label="Toggle menu">
+            <i class="fa fa-bars fa-2x"></i>
+        </button>
+    </div>
 
     <!-- Mobile Menu -->
     <div class="mobile-nav">
