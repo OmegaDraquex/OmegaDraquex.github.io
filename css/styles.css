@@ -39,7 +39,8 @@
 }
 
 html {
-    scroll-behavior: smooth
+    scroll-behavior: smooth;
+    overflow-x: hidden;
 }
 
 body {
@@ -50,6 +51,7 @@ body {
     transition: background-color 0.2s ease, color 0.2s ease;
     max-width: 1400px;
     margin: 0 auto;
+    overflow-x: hidden;
 }
 
 a {
@@ -1014,7 +1016,7 @@ footer p {
     }
 
     .project-grid-section .grid-container {
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
     }
   
     /*SECTION 4:Contact */
