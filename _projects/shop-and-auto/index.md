@@ -3,7 +3,7 @@ layout: post
 title: Auto Shop Tech & Vehicle Work
 description: Projects that I undertook at my family auto repair shop, mostly the ones that have nothing to do with cars.
 card_image: /assets/mytransmissiononajackandmycarontheliftaboveit.jpg
-order: 6
+order: 7
 skills:
   - Automotive Diagnostics
   - Engine & Transmission Service

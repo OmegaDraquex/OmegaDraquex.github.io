@@ -3,7 +3,8 @@ layout: post
 title: Repair, Mods & Reverse Engineering
 description: Some of the projects, big and small, that involve physical hardware. From repairing electrical appliances using a bit of robotics to helping out my relative and learning about RFID along the way.
 card_image: /assets/photooflaptoptakenapartwithacableonthethunderboltchipconnectedtoausbtoflashitbecauseitdiedthinkpadt480s.jpg
-order: 5
+order: 6
+featured: true
 skills:
   - ESP32 Projects
   - Proxmark3 RFID Cloning

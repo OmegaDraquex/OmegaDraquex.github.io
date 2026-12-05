@@ -3,7 +3,8 @@ layout: post
 title: Synchronous Digital State Machine Controller
 description: My Intro to Logic Design Final Project. A Breadboard State Machine for a simple vending machine controller.
 card_image: /assets/FSMbreadboardfinalprojectona3dprintedholderthatholdstheboardandtheanalogdiscovery.jpg
-order: 7
+order: 4
+featured: true
 skills:
   - Digital Logic Design
   - Karnaugh-Map Minimization

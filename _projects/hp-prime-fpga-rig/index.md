@@ -1,9 +1,10 @@
 ---
 layout: post
 title: HP Prime G2 FPGA Video Interface
-description: A solution in search of a problem. I bought a calculator, found a cool FPGA project online for it, wanted to try it and iterate on it.
+description: Custom Verilog RTL on a Gowin Tang Nano 9K tapping the calculator's internal LCD bus to stream live 320x240 video over HDMI at 640x480@60.
 card_image: /assets/Tang9knocalculatorhdmidemo.jpg
 order: 1
+featured: true
 skills:
   - Verilog HDL
   - Gowin Tang Nano 9K FPGA

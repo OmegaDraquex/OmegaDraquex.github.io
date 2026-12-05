@@ -1,12 +1,14 @@
 ---
 layout: post
-title: Autonomous Line-Tracking Robot Car
-description: A log of my NCSU Embedded Systems Experience
+title: Autonomous Navigation Robot Car
+description: Bare-metal TI MSP430 firmware and multi-sensor navigation platform (VL53L0X ToF, PMW3901 optical flow, 9-DOF IMU) with automated motor calibration and ESP32 WiFi telemetry.
 card_image: /assets/306front.jpg
 order: 2
+featured: true
 skills:
   - MSP430 Bare-Metal C
-  - Robotics
+  - 9-DOF IMU & ToF / Optical Flow
+  - ESP32 Telemetry
   - SMD Soldering & Rework
 ---
 

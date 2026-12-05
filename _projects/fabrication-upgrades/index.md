@@ -4,8 +4,9 @@ title: Printer & Fabrication Upgrades
 description: A collection of projects involving maker equipment, such as my 3D Printer and other equipment I have worked on.
 card_image: /assets/digitalcalipersmeasuringneodengearrod.jpg
 order: 3
+featured: true
 skills:
-  - Python GUI Development
+  - KiCad-to-NeoDen CSV Automation
   - Pick-and-Place Workflow Automation
   - SMT Assembly
   - SolidWorks CAD

@@ -46,27 +46,25 @@ skills:
   - category: Languages & HDL
     tools:
     - Embedded C
-    - C++
     - Verilog HDL
     - Bash
     - Assembly
-    - MATLAB
   - category: Embedded & Digital Logic
     tools:
     - TI MSP430
     - ESP32
     - FPGAs (Gowin)
-    - DAC / PWM / GPIO
+    - PWM / GPIO
     - TTL Logic
     - FSM Design
   - category: Fabrication & EDA
     tools:
-    - SolidWorks
-    - FDM 3D Printing
-    - CNC PCB Milling
-    - KiCad
-    - SMT Pick-and-Place
     - Soldering (SMD & Through-Hole)
+    - SolidWorks
+    - SMT Pick-and-Place
+    - CNC PCB Milling
+    - FDM 3D Printing
+    - KiCad
   - category: Lab & Tools
     tools:
     - Oscilloscopes

@@ -1,9 +1,10 @@
 ---
 layout: post
 title: Bed-Occupancy Sensor & Wake Accountability
-description: Eager to try out new software and use it to make a fun little project, I built a system that uses Mark Zuckerberg's latest push in the AI race to give me a push out of bed.
+description: Non-intrusive under-mattress force-sensitive resistor (FSR) and ESP32 ADC occupancy sensor with software debouncing and SolidWorks-modeled pressure puck.
 card_image: /assets/bedsensormain.jpg
-order: 4
+order: 5
+featured: true
 skills:
   - ESP32
   - Analog Sensor

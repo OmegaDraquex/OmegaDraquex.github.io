@@ -282,9 +282,27 @@ nav .left .nav-mini-me {
 
 /* Project cards: square highlight image left, text right */
 .project-grid-section .grid-container .project-link .project-card {
+    display: flex;
     flex-direction: row;
     gap: 18px;
     align-items: flex-start;
+    width: 100%;
+    height: 100%;
+    box-sizing: border-box;
+    padding: 16px;
+    background: var(--background-color);
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08),
+                0 2px 4px -1px rgba(0, 0, 0, 0.05);
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    overflow: hidden;
+}
+
+.project-grid-section .grid-container .project-link .project-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 18px -4px rgba(0, 0, 0, 0.12),
+                0 4px 6px -2px rgba(0, 0, 0, 0.06);
 }
 
 .project-grid-section .card-image {
@@ -295,7 +313,8 @@ nav .left .nav-mini-me {
     width: 150px;
     aspect-ratio: 1/1;
     object-fit: cover;
-    border-radius: 12px;
+    border-radius: 10px;
+    display: block;
 }
 
 .project-grid-section .card-text {
@@ -303,12 +322,20 @@ nav .left .nav-mini-me {
     min-width: 0;
 }
 
+.project-grid-section .subsection-heading {
+    font-size: 22px;
+    font-weight: 600;
+    margin: 42px 0 16px;
+    padding: 0 10px;
+    color: var(--text-color);
+}
+
 @media (max-width: 600px) {
     .project-grid-section .card-image {
-        flex-basis: 110px;
+        flex-basis: 105px;
     }
     .project-grid-section .card-image img {
-        width: 110px;
+        width: 105px;
     }
 }
 
@@ -317,57 +344,31 @@ nav .left .nav-mini-me {
 .project-grid-section {
     margin-bottom: 100px;
     margin-top: 50px;
-    display:flex;
+    display: flex;
     flex-direction: column;
-    justify-content: center; 
-   }
+    justify-content: center;
+}
 
-.project-grid-section h2{
+.project-grid-section h2 {
     font-size: 34px;
-    margin-bottom: 10px;
+    margin-bottom: 16px;
     padding: 0 10px;
 }
 
 .project-grid-section .grid-container {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(450px, 1fr));
-    gap: 25px;
+    gap: 22px;
     width: 100%;
     margin: 0 auto;
     align-items: stretch;
-  
 }
 
 .project-grid-section .project-link {
     text-decoration: none;
     color: inherit;
-    display: inline-block;
-}
-
-.project-grid-section .grid-container .project-link .project-card {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    height: 100%; /* Take full height of grid cell */
-    box-sizing: border-box;
-    padding: 15px;
-    background: var(--background-color);
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 
-                0 2px 4px -1px rgba(0, 0, 0, 0.06);
-    border-radius: 8px;
-    border: 1px solid rgba(0, 0, 0, 0.05);
-    transition: all 0.3s ease;
-    overflow: hidden;
-}
-
-.project-card img {
-    width: 100%; 
-    max-width: 100%; 
-    aspect-ratio: 3/1;
-    object-fit: cover;
     display: block;
-    border-radius: 6px;
-    margin-bottom: 10px; 
+    height: 100%;
 }
 
 
@@ -445,6 +446,9 @@ nav .left .nav-mini-me {
 .skills-section .skill-categories {
     list-style: none;
     padding-left: 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(360px, 100%), 1fr));
+    gap: 18px;
    }
 
 .skills-section .skill-categories .skills-card  span{
@@ -452,12 +456,12 @@ nav .left .nav-mini-me {
 }
 
 .skills-section .skill-categories .skills-card {
-    margin-bottom: 15px;
-    padding: 15px;
-    border-radius: 15px;
-    border: 1px solid rgba(0, 0, 0, 0.05);    
-    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 
-                  0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    height: 100%;
+    padding: 18px;
+    border-radius: 12px;
+    border: 1px solid rgba(0, 0, 0, 0.06);    
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.08), 
+                  0 2px 4px -1px rgba(0, 0, 0, 0.05);
    }
 
 .skills-section .skill-categories .category-label {
@@ -515,24 +519,42 @@ nav .left .nav-mini-me {
     margin: 0;
 }
 
-.contact-section .email-button {
+.contact-section .contact-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+}
+
+.contact-section .email-button,
+.contact-section .resume-button {
     display: inline-block;
     font-size: 16px;
     font-family: 'Poppins', sans-serif;
-    color: #fff;
-    background-color: var(--link-color);
-    border: none;
     border-radius: 6px;
     height: 50px;
-    line-height: 50px;
-    padding: 0 45px;
+    line-height: 46px;
+    padding: 0 32px;
     cursor: pointer;
     text-decoration: none;
-    transition: 0.1s;
+    transition: 0.15s;
 }
 
-.contact-section .email-button:hover {
-    filter: brightness(1.15);
+.contact-section .email-button {
+    color: #fff;
+    background-color: var(--link-color);
+    border: 2px solid var(--link-color);
+}
+
+.contact-section .resume-button {
+    color: var(--link-color);
+    background-color: transparent;
+    border: 2px solid var(--link-color);
+}
+
+.contact-section .email-button:hover,
+.contact-section .resume-button:hover {
+    filter: brightness(1.1);
 }
 
 
@@ -816,8 +838,8 @@ footer p {
 
     /*   Section 2: Project-grid  */
     .project-grid-section .grid-container .project-card {
-        max-width: 500px;
-        height: 500px; 
+        max-width: 100%;
+        height: auto;
         margin: 0 auto;
     }
 
