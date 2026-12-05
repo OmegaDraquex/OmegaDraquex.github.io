@@ -35,3 +35,11 @@ skills:
 {% include image-gallery.html images="/assets/hp11.jpg" height="350" %}
 {% include image-gallery.html images="/assets/hp12.jpg" height="350" %}
 {% include image-gallery.html images="/assets/hp13.jpg" height="350" %}
+
+The garbled mess of pixels at the end of the story above did not stay garbled. The video side of the rig works now: the FPGA takes the Prime's screen and puts out the full 320x240 frame over HDMI at 640x480, title bar, app icons, and soft keys all there and readable. The one flaw left is the small text. Tiny labels still show some bit noise, so the big picture is clean and the fine print is fuzzy.
+
+While the video side was coming together, I also went after the USB side of the calculator. The long-term goal for this project is a PC driving the Prime, and moving programs on and off the calculator normally means using HP's Connectivity Kit software. I wanted a command-line way to do it. So I captured the USB traffic between the Prime and the Connectivity Kit (version 2.4.2) using Wireshark with USBPcap, and worked out the calculator's USB HID protocol from the captures. The calculator calls it Protocol V3. The Prime's USB protocol has been reverse engineered before, mostly back around 2013 for the original calculator, but HP changed the protocol in later firmware, and the current one is sparsely documented. What exists for it is mostly other people's code rather than a written spec, so I documented the full V3 wire protocol in the repo as I figured it out.
+
+The result is a tool I call hp-prime-g2-cli. From the command line it can send PPL programs to the Prime, pull programs off it, and inspect what is on it, no HP software involved. In the interest of the same honesty as the rest of this page: the captures and the protocol reverse engineering are my work. The CLI code itself was written by an LLM working from my notes on the protocol, because the part I cared about learning was the protocol, not writing another command line parser. The code is on my GitHub: https://github.com/OmegaDraquex/hp-prime-g2-cli
+
+What is still ahead is the part I described at the start: keypresses driven from the PC side, and an LLM watching the captured screen and working the calculator to demo its features. The video output and the program transfer were the two foundations that had to exist first. They exist now.
