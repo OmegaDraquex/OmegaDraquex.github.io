@@ -922,8 +922,26 @@ footer p {
 
 @media (max-width: 768px) {
     /* NEVBAR*/
+    nav .right.desktop-nav,
     .desktop-nav {
         display: none;
+    }
+
+    nav .left a {
+        font-size: 22px;
+        white-space: nowrap;
+    }
+
+    nav .nav-right-group {
+        gap: 10px;
+    }
+
+    .project-grid-section h2 {
+        font-size: 26px;
+    }
+
+    .project-grid-section .subsection-heading {
+        font-size: 20px;
     }
 
     nav .menu-toggle {
