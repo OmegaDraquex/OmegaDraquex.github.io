@@ -23,7 +23,7 @@ repos:
 
 While putting the video side of my [HP Prime G2 FPGA Video Interface](/projects/hp-prime-fpga-rig/) on hold, I went after the USB side of the calculator. The long-term goal is a PC driving the Prime directly, and moving programs on and off the calculator normally means using HP's Connectivity Kit software. I wanted a cross-platform, command-line way to do it without touching HP's GUI.
 
-I captured the USB traffic between the Prime G2 and Connectivity Kit (version 2.4.2) using Wireshark with USBPcap, and worked out the calculator's USB HID Protocol V3 framing from the captures. An older version of the Prime's USB protocol was reverse engineered around 2013 for the original calculator, but HP changed the protocol in later firmware and the current version is sparsely documented. What existed was mostly scattered across other people's code rather than a written spec, so this project documents and implements the current protocol cleanly.
+I ran multiple rounds of USB packet captures between the Prime G2 and Connectivity Kit (version 2.4.2) using Wireshark with USBPcap, and had Google Antigravity decode the calculator's USB HID Protocol V3 framing from those captures. An older version of the Prime's USB protocol was reverse engineered around 2013 for the original calculator, but HP changed the protocol in later firmware and the current version is sparsely documented. What existed was mostly scattered across other people's code rather than a written spec, so this project documents and implements the current protocol cleanly.
 
 ## What It Does
 
@@ -34,6 +34,6 @@ I captured the USB traffic between the Prime G2 and Connectivity Kit (version 2.
 
 ## Notes on the Workflow
 
-In the interest of the same honesty as the [FPGA video write-up](/projects/hp-prime-fpga-rig/): the USBPcap captures and protocol reverse engineering are my work, while the Python CLI packaging and parser code was built with LLM assistance working directly from my protocol notes. The part I cared about was reverse engineering the protocol and building a fast workflow to write and test programs on real calculator hardware.
+In the interest of the same honesty as the [FPGA video write-up](/projects/hp-prime-fpga-rig/): I collected the Wireshark/USBPcap packet captures across several iterations and directed the testing on real hardware, while Google Antigravity decoded the protocol framing from those captures and wrote the Python CLI, parser, and packaging. The part I cared about was getting a fast, reliable workflow to write and test programs on real calculator hardware.
 
 You can install it directly via `pipx install hp-prime-g2-cli` or inspect the protocol notes and source on [GitHub](https://github.com/OmegaDraquex/hp-prime-g2-cli).
