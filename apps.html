@@ -15,19 +15,19 @@ permalink: /apps/
     <ul class="apps-list">
         {% for app in site.data.apps %}
         <li class="app-row">
-            <div class="app-icon-wrap">
-                <img
-                    class="app-icon"
-                    src="{{ app.icon }}"
-                    alt=""
-                    width="72"
-                    height="72"
-                    {% if forloop.index > 2 %}loading="lazy"{% else %}loading="eager"{% endif %}
-                    decoding="async"
-                >
-            </div>
+            <div class="app-card-head">
+                <div class="app-icon-wrap">
+                    <img
+                        class="app-icon"
+                        src="{{ app.icon }}"
+                        alt=""
+                        width="52"
+                        height="52"
+                        {% if forloop.index > 2 %}loading="lazy"{% else %}loading="eager"{% endif %}
+                        decoding="async"
+                    >
+                </div>
 
-            <div class="app-body">
                 <div class="app-title-row">
                     <h2 class="app-name">
                         <a
@@ -53,7 +53,28 @@ permalink: /apps/
                     </a>
                     {% endif %}
                 </div>
+            </div>
 
+            {% if app.demo %}
+            <div class="app-demo-stage">
+                <picture>
+                    {% if app.poster %}
+                    <source srcset="{{ app.poster }}" media="(prefers-reduced-motion: reduce)">
+                    {% endif %}
+                    <img
+                        class="app-demo-media"
+                        src="{{ app.demo }}"
+                        alt="{{ app.name }} live gameplay preview"
+                        width="360"
+                        height="779"
+                        {% if forloop.index > 2 %}loading="lazy"{% else %}loading="eager"{% endif %}
+                        decoding="async"
+                    >
+                </picture>
+            </div>
+            {% endif %}
+
+            <div class="app-body">
                 <p class="app-description">{{ app.description }}</p>
 
                 {% if app.tags %}

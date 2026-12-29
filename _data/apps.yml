@@ -3,6 +3,8 @@
   url: https://ajbianchi.com/biancadonk/
   repo: https://github.com/OmegaDraquex/biancadonk
   icon: /assets/apps/biancadonk.webp
+  demo: /assets/apps/demos/biancadonk.webp
+  poster: /assets/apps/demos/biancadonk-poster.webp
   description: >-
     Zero-lobby offline mental math trainer with 46 adaptive skills, spaced-repetition retests, BLITZ overdrive streaks, collectible public-domain art rewards, and custom Lo-Fi Rhodes Shepard-tone audio.
   tags:
@@ -15,6 +17,8 @@
   url: https://ajbianchi.com/baloge/
   repo: https://github.com/OmegaDraquex/baloge
   icon: /assets/apps/baloge.webp
+  demo: /assets/apps/demos/baloge.webp
+  poster: /assets/apps/demos/baloge-poster.webp
   description: >-
     Minimal dark-mode chess trainer pairing a 50,000-puzzle offline Lichess FSRS-7 queue (with automatic Rust weight optimization) and Elo-adaptive games against Stockfish 19 or an on-device Allie 2.2 neural model. Game blunders automatically feed back into your puzzle queue.
   tags:
@@ -27,6 +31,8 @@
   url: https://ajbianchi.com/poohp/
   repo: https://github.com/OmegaDraquex/poohp
   icon: /assets/apps/poohp.webp
+  demo: /assets/apps/demos/poohp.webp
+  poster: /assets/apps/demos/poohp-poster.webp
   description: >-
     Matte-ceramic 3D stepped-block climbing puzzle platformer spanning 250 solver-verified campaign levels across five biomes, with instant rewind, procedural audio, and shareable QR level codes.
   tags:
@@ -39,6 +45,8 @@
   url: https://ajbianchi.com/veckat/
   repo: https://github.com/OmegaDraquex/veckat
   icon: /assets/apps/veckat.webp
+  demo: /assets/apps/demos/veckat.webp
+  poster: /assets/apps/demos/veckat-poster.webp
   description: >-
     Clean, ad-free hexagonal arrow-clearing puzzle featuring a Kahn-DAG-verified 100% solvable generator, hold-to-preview raycasting, unlimited undo, and an Okabe-Ito colorblind-safe palette.
   tags:
