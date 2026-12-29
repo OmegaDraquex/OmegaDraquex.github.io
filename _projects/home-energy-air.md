@@ -3,7 +3,7 @@ layout: post
 title: Home Energy Monitoring & Air Quality
 description: Open-source ESPHome sensors for whole-home AC power tracking, PM2.5/VOC/CO2 air monitoring, and custom ERV ventilation.
 card_image: /assets/energyrecoveryvfinishedbutnotinstalled.jpg
-order: 8
+order: 9
 skills:
   - ESPHome
   - AC Power Monitoring
@@ -12,6 +12,13 @@ skills:
   - Energy Cost Optimization
   - ERV & Ventilation Design
   - CAD Enclosure Design
+repos:
+  - label: ESP32 & ESPHome Configs
+    url: https://github.com/OmegaDraquex/PersonalESP32andESPhome
+    icon: github
+  - label: Home Assistant Automations
+    url: https://github.com/OmegaDraquex/PersonalHAAutomationBackups
+    icon: github
 card_thumb: /assets/thumbs/home-energy-air.webp
 redirect_from:
   - /projects/home-energy-air/index/

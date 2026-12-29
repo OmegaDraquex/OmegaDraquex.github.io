@@ -3,7 +3,7 @@ layout: post
 title: Printer & Fabrication Upgrades
 description: KiCad-to-NeoDen pick-and-place CSV tooling, SMT workflow automation, and enclosure, vibration, and VOC upgrades for FDM 3D printing.
 card_image: /assets/digitalcalipersmeasuringneodengearrod.jpg
-order: 3
+order: 4
 featured: true
 skills:
   - KiCad-to-NeoDen CSV
@@ -13,6 +13,10 @@ skills:
   - FDM 3D Printing
   - TPU Flexible Printing
   - Mechanical Troubleshooting
+repos:
+  - label: View NeoDenCSVTool on GitHub
+    url: https://github.com/OmegaDraquex/NeoDenCSVTool
+    icon: github
 card_thumb: /assets/thumbs/fabrication-upgrades.webp
 redirect_from:
   - /projects/fabrication-upgrades/index/

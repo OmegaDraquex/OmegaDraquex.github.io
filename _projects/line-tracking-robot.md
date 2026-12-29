@@ -3,13 +3,17 @@ layout: post
 title: Autonomous Navigation Robot Car
 description: Bare-metal TI MSP430 firmware and multi-sensor navigation (ToF, optical flow, 9-DOF IMU) with auto motor calibration and ESP32 telemetry.
 card_image: /assets/306front.jpg
-order: 2
+order: 3
 featured: true
 skills:
   - MSP430 Bare-Metal C
   - IMU / ToF / Optical Flow
   - ESP32 Telemetry
   - SMD Soldering & Rework
+repos:
+  - label: View on GitHub (ECE306)
+    url: https://github.com/OmegaDraquex/ECE306
+    icon: github
 card_thumb: /assets/thumbs/line-tracking-robot.webp
 redirect_from:
   - /projects/line-tracking-robot/index/

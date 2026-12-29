@@ -3,7 +3,7 @@ layout: post
 title: Software Tinkering
 description: An assortment of my experiments using various things on the computer.
 card_image: /assets/hirescloseupofmmwavesensorconnectedtoverytinyesp32inmyhand.jpg
-order: 10
+order: 11
 skills:
   - LC-3 Assembly
   - C Programming

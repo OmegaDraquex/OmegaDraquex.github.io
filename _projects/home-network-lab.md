@@ -3,7 +3,7 @@ layout: post
 title: Home Network & Self-Hosted Lab
 description: Using my Information Technology education both at home and at work.
 card_image: /assets/u6proontheceiling.jpg
-order: 9
+order: 10
 skills:
   - MikroTik RouterOS Administration
   - UniFi AP Deployment

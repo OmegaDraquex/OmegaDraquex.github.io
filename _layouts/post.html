@@ -16,6 +16,18 @@ layout: wrapper
             {% endfor %}
         </ul>
         {% endif %}
+        {% if page.repos %}
+        <div class="post-links" role="group" aria-label="Project links">
+            {% for link in page.repos %}
+            <a class="post-repo-link" href="{{ link.url }}" target="_blank" rel="noopener noreferrer">
+                {% include icon.html name=link.icon size=16 %}
+                <span>{{ link.label }}</span>
+                <span aria-hidden="true">↗</span>
+                <span class="sr-only"> (opens in new tab)</span>
+            </a>
+            {% endfor %}
+        </div>
+        {% endif %}
         {% if page.card_image %}
         <figure class="post-hero-media">
             <img src="{{ page.card_image }}" alt="{{ page.title }} highlight photo" fetchpriority="high" decoding="async">

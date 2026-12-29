@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Anthony Bianchi — Engineering Portfolio (2026 Editorial Hardware System)
+   Anthony Bianchi | Engineering Portfolio (2026 Editorial Hardware System)
    Palette: Anodized Graphite + PCB Copper-Amber (Dark)
             Warm Archival Paper + Burnt Copper (Light)
    All text pairs >= 4.5:1 & UI control borders >= 3.4:1 (WCAG 2.2 AA)
@@ -461,7 +461,7 @@ p {
 }
 
 /* ==========================================================================
-   Section 1: Hero (Tight above-the-fold rhythm — Featured Projects peek below)
+   Section 1: Hero (Tight above-the-fold rhythm, Featured Projects peek below)
    ========================================================================== */
 
 .hero-section {
@@ -784,7 +784,7 @@ p {
 }
 
 /* ==========================================================================
-   Section 3: Skills (Balanced 2x2 Grid — Zero Orphan Card)
+   Section 3: Skills (Balanced 2x2 Grid, Zero Orphan Card)
    ========================================================================== */
 
 .skills-section {
@@ -1087,7 +1087,36 @@ p {
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
+    margin-bottom: 18px;
+}
+
+.post-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
     margin-bottom: 24px;
+}
+
+.post-repo-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    min-height: 44px;
+    padding: 8px 14px;
+    border-radius: var(--radius-sm);
+    border: 1.5px solid var(--ui-border);
+    background: var(--bg-canvas);
+    color: var(--text-primary);
+    font-family: var(--font-mono);
+    font-size: 0.84375rem;
+    font-weight: 400;
+    transition: border-color 0.16s ease, color 0.16s ease, background-color 0.16s ease;
+}
+
+.post-repo-link:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: var(--bg-subtle);
 }
 
 .post-hero-media {
