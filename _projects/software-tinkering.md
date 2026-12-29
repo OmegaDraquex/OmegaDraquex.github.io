@@ -8,6 +8,9 @@ skills:
   - LC-3 Assembly
   - C Programming
   - Local LLM/AI Deployment
+card_thumb: /assets/thumbs/software-tinkering.webp
+redirect_from:
+  - /projects/software-tinkering/index/
 ---
 
 ## Description

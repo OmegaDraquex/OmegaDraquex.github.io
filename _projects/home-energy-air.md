@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Home Energy Monitoring & Air Quality
-description: I like to use open-source software and inexpensive electronics to measure and do things around the house, from making sure the air is clean and safe to understanding what is contributing to the electric bill.
+description: Open-source ESPHome sensors for whole-home AC power tracking, PM2.5/VOC/CO2 air monitoring, and custom ERV ventilation.
 card_image: /assets/energyrecoveryvfinishedbutnotinstalled.jpg
 order: 8
 skills:
@@ -12,6 +12,9 @@ skills:
   - Energy Cost Optimization
   - ERV & Ventilation Design
   - CAD Enclosure Design
+card_thumb: /assets/thumbs/home-energy-air.webp
+redirect_from:
+  - /projects/home-energy-air/index/
 ---
 
 ## Description

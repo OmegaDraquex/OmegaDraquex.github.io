@@ -1,12 +1,21 @@
-<!-- SECTION 4: Contact-->
-<section id="contact" class="contact-section">
-    <h2>Contact</h2>
+<!-- Contact -->
+<section id="contact" class="contact-section" aria-labelledby="contact-heading">
+    <h2 id="contact-heading">Contact</h2>
 
     <div class="group">
-        <p>Open to Summer 2027 hardware, embedded systems, and FPGA engineering internships.</p>
+        <p>Open to hardware, embedded systems, FPGA, and engineering opportunities — feel free to reach out or grab my resume.</p>
         <div class="contact-actions">
-            <a class="email-button" href="mailto:anthonybianchi112+website@gmail.com">Email me</a>
-            <a class="resume-button" href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">View Resume (PDF)</a>
+            <a class="btn-primary" href="mailto:{{ site.email }}">
+                {% include icon.html name="mail" size=17 %}
+                <span>Email Me</span>
+            </a>
+            <a class="btn-secondary" href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">
+                {% include icon.html name="file-text" size=17 %}
+                <span>View Resume (PDF)</span>
+            </a>
         </div>
+        <p class="contact-email-plain">
+            Direct email: <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+        </p>
     </div>
 </section>

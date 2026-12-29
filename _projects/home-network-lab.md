@@ -12,6 +12,9 @@ skills:
   - Cloudflare Tunnels
   - Virtualized Home Lab
   - Self-Hosted Services
+card_thumb: /assets/thumbs/home-network-lab.webp
+redirect_from:
+  - /projects/home-network-lab/index/
 ---
 
   I have always been a person who wanted to play with technology and see what it could do. I would watch a lot of nerdy computer videos on YouTube and find it all so fascinating. In middle school, I got a Raspberry Pi for my birthday and learned how to use Linux and the shell command line, years before my first Linux class. I would spin up servers like Pi-Hole DNS AD Block and make my family deal with the buggy repercussions. I learned that they highly value a fast, stable connection, so I made sure my future network projects aligned with that. I found that the original Spectrum Cable Modem Router caused frequent slowdowns and intermittent disconnects. 

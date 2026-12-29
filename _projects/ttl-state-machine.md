@@ -10,6 +10,9 @@ skills:
   - Karnaugh-Map Minimization
   - 74-Series TTL
   - Breadboard Prototyping
+card_thumb: /assets/thumbs/ttl-state-machine.webp
+redirect_from:
+  - /projects/ttl-state-machine/index/
 ---
 
 ## Description

@@ -1,0 +1,70 @@
+---
+layout: wrapper
+title: Apps
+description: Personal offline-first PWA and Android apps built by Anthony Bianchi — mental math, FSRS-7 chess training, 3D stepped-block puzzles, and hexagonal logic games.
+permalink: /apps/
+---
+
+<section class="apps-section" aria-labelledby="apps-heading">
+    <header class="apps-header">
+        <a class="post-back" href="/">← Back to Portfolio</a>
+        <h1 id="apps-heading">Apps</h1>
+        <p class="apps-intro">A side shelf of personal, offline-first PWA and Android apps for daily training and puzzles. Select any app to launch it in your browser or add it to your home screen.</p>
+    </header>
+
+    <ul class="apps-list">
+        {% for app in site.data.apps %}
+        <li class="app-row">
+            <div class="app-icon-wrap">
+                <img
+                    class="app-icon"
+                    src="{{ app.icon }}"
+                    alt=""
+                    width="72"
+                    height="72"
+                    {% if forloop.index > 2 %}loading="lazy"{% else %}loading="eager"{% endif %}
+                    decoding="async"
+                >
+            </div>
+
+            <div class="app-body">
+                <div class="app-title-row">
+                    <h2 class="app-name">
+                        <a
+                            class="app-launch-link"
+                            href="{{ app.url }}"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                        >
+                            <span>{{ app.name }}</span><span class="app-launch-arrow" aria-hidden="true">↗</span><span class="sr-only"> (opens in new tab)</span>
+                        </a>
+                    </h2>
+
+                    {% if app.repo %}
+                    <a
+                        class="app-source-link"
+                        href="{{ app.repo }}"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        aria-label="{{ app.name }} source code on GitHub (opens in new tab)"
+                    >
+                        {% include icon.html name="github" size=15 %}
+                        <span>Source</span>
+                    </a>
+                    {% endif %}
+                </div>
+
+                <p class="app-description">{{ app.description }}</p>
+
+                {% if app.tags %}
+                <ul class="app-tags" aria-label="Technologies">
+                    {% for tag in app.tags %}
+                    <li class="tag">{{ tag }}</li>
+                    {% endfor %}
+                </ul>
+                {% endif %}
+            </div>
+        </li>
+        {% endfor %}
+    </ul>
+</section>

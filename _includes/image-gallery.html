@@ -1,30 +1,31 @@
-{% assign image_paths = include.images | split: ", " %}
-{% assign gallery_height = include.height | default: "300" %}
+{% assign image_paths = include.images | split: "," %}
+{% assign gallery_height = include.height | default: "360" %}
+{% assign fallback_alt = page.title | default: site.name | append: " build photo" %}
 
-<div class="image-gallery" style="--gallery-height: {{ gallery_height }}px;">
-  {% for image_path in image_paths %}
-      {% assign image_name = image_path | strip %}
-      {% assign first_char = image_name | slice: 0 %}
-      {% if image_name contains 'https://' %}
-          <img 
-              src="{{ image_name }}"
-              alt="{{ page.title | default: site.name }} project image"
-              loading="lazy"
-          />
-      {% elsif first_char == '/' %}
-          <img 
-              src="{{ image_name }}"
-              alt="{{ page.title | default: site.name }} project image"
-              loading="lazy"
-          />
-      {% else %}
-          {% assign page_url_without_index = page.url | remove: 'index' | remove: '.html' %}
-          <img 
-              src="{{ page_url_without_index }}{{ image_name }}" 
-              alt="{{ page.title | default: site.name }} project image"
-              loading="lazy"
-              onerror="this.onerror=null;this.src=this.src.replace('.webp','.png').replace('.png','.webp');"
-          />
-      {% endif %}
-  {% endfor %}
-</div>
+<figure class="image-gallery-block">
+    <div class="image-gallery" style="--gallery-height: {{ gallery_height }}px;">
+        {% for image_path in image_paths %}
+            {% assign image_name = image_path | strip %}
+            {% assign first_char = image_name | slice: 0 %}
+            {% if image_name contains 'https://' or first_char == '/' %}
+                <img
+                    src="{{ image_name }}"
+                    alt="{{ include.alt | default: fallback_alt }}"
+                    loading="lazy"
+                    decoding="async"
+                />
+            {% else %}
+                {% assign page_url_without_index = page.url | remove: 'index' | remove: '.html' %}
+                <img
+                    src="{{ page_url_without_index }}{{ image_name }}"
+                    alt="{{ include.alt | default: fallback_alt }}"
+                    loading="lazy"
+                    decoding="async"
+                />
+            {% endif %}
+        {% endfor %}
+    </div>
+    {% if include.caption %}
+    <figcaption class="gallery-caption">{{ include.caption }}</figcaption>
+    {% endif %}
+</figure>

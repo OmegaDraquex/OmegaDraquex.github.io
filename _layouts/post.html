@@ -2,34 +2,28 @@
 layout: wrapper
 ---
 
-<div class="post-view">
-    <div class="summary">
-        
-       
-        {% if page.card_image %}
-        <img src="{{ page.card_image }}" alt="{{ page.title }} highlight image">
+<article class="post-view">
+    <header class="post-header">
+        <a class="post-back" href="/#projects">← Back to Projects</a>
+        <h1>{{ page.title }}</h1>
+        {% if page.description %}
+        <p class="post-dek">{{ page.description }}</p>
         {% endif %}
-        
-        <div class="title-header">
-            <h1>{{page.title}}</h1>
-        </div>
-        
-        <div class="project-description">
-            <h2>Project Overview</h2>
-            <p>{{ page.description }}</p>
-        </div>
-        <div class="skills-card">
-            <h2>Skills Used</h2> 
-            <div class="skills-list">
-                {% for skill in page.skills %}
-                <span class="skill">{{ skill }}</span>    
-                {% endfor %}
-            </div>
-        </div>
-    </div>
-      
-    <div class="content">
-        {{content}}
-    </div>
-</div>
+        {% if page.skills %}
+        <ul class="post-skills-list" aria-label="Skills used">
+            {% for skill in page.skills %}
+            <li class="skill">{{ skill }}</li>
+            {% endfor %}
+        </ul>
+        {% endif %}
+        {% if page.card_image %}
+        <figure class="post-hero-media">
+            <img src="{{ page.card_image }}" alt="{{ page.title }} highlight photo" fetchpriority="high" decoding="async">
+        </figure>
+        {% endif %}
+    </header>
 
+    <div class="content">
+        {{ content }}
+    </div>
+</article>

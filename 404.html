@@ -1,32 +1,15 @@
 ---
 permalink: /404.html
 layout: wrapper
+title: Page Not Found
 ---
 
-<style type="text/css" media="screen">
-  .container {
-    min-height: 80vh;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-    padding: 20px;
-}
-
-.container h1 {
-    font-size: 6rem;
-    margin-bottom: 1rem;
-}
-
-.container p {
-    font-size: 1.25rem;
- }
-</style>
-
-<div class="container">
-  <h1>404</h1>
-
-  <p><strong>Page not found :(</strong></p>
-  <p>The requested page could not be found.</p>
-</div>
+<section class="not-found" aria-labelledby="not-found-heading">
+    <h1 id="not-found-heading">404</h1>
+    <p class="not-found-lead">That page isn't here.</p>
+    <p class="not-found-sub">The link may have moved or been mistyped.</p>
+    <div class="not-found-actions">
+        <a class="btn-primary" href="/">Back to Home</a>
+        <a class="btn-secondary" href="/projects/">Browse Projects</a>
+    </div>
+</section>

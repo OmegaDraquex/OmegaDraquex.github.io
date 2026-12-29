@@ -1,23 +1,17 @@
-<section id="skills" class="skills-section">
-    <h2>Skills</h2>
-        
-    <ul class="skill-categories">
-        {% for skill in site.skills %}
-          <li>
-            <div class="skills-card">
-              <span class="category-label">{{ skill.category}}</span>
-            
-              <ul class="skills-list">
-                {% for skill in skill.tools %}
-                  <li class="skill">
-                    {{ skill }}
-                  </li>
-                {% endfor %}
-                </ul>
-            </div>
-            
-          </li> 
-        {% endfor %}
-      </ul>
+<!-- Skills -->
+<section id="skills" class="skills-section" aria-labelledby="skills-heading">
+    <h2 id="skills-heading">Skills</h2>
 
+    <ul class="skill-categories">
+        {% for group in site.skills %}
+        <li class="skills-card">
+            <h3 class="category-label">{{ group.category }}</h3>
+            <ul class="skills-list">
+                {% for tool in group.tools %}
+                <li class="skill">{{ tool }}</li>
+                {% endfor %}
+            </ul>
+        </li>
+        {% endfor %}
+    </ul>
 </section>

@@ -9,6 +9,9 @@ skills:
   - ESP32 Projects
   - Proxmark3 RFID Cloning
   - Console Hardware Modding
+card_thumb: /assets/thumbs/repair-and-mods.webp
+redirect_from:
+  - /projects/repair-and-mods/index/
 ---
 
 ## Motorized Trash Can Repair

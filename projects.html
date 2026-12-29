@@ -1,8 +1,22 @@
 ---
-
 layout: wrapper
+title: Projects
+description: Hardware, embedded systems, FPGA, fabrication, and lab builds by Anthony Bianchi.
 permalink: /projects/
-
 ---
 
-{% include projects.html%}
+{% include projects.html heading_level="h1" %}
+
+<section class="projects-cta-strip" aria-label="Next steps">
+    <p>Interested in working together or want the concise overview?</p>
+    <div class="projects-cta-actions">
+        <a class="btn-primary" href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">
+            {% include icon.html name="file-text" size=17 %}
+            <span>View Resume (PDF)</span>
+        </a>
+        <a class="btn-secondary" href="mailto:{{ site.email }}">
+            {% include icon.html name="mail" size=17 %}
+            <span>Email Me</span>
+        </a>
+    </div>
+</section>

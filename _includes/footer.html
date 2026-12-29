@@ -1,18 +1,17 @@
 <footer>
-    <div class="footer-content">
-        <div class="links">
-            <a href="/">
-                <span>Home</span>
-            </a>
-            <a href="/projects/">
-                <span>Projects</span>
-            </a>
-            <a href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">
-                <span>Resume</span>
-            </a>
+    <div class="footer-inner">
+        <nav class="footer-nav" aria-label="Footer">
+            <ul class="footer-links">
+                <li><a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a></li>
+                <li><a href="/projects/"{% if page.url == "/projects/" %} aria-current="page"{% elsif page.url contains "/projects/" %} class="is-section-active"{% endif %}>Projects</a></li>
+                <li><a href="/apps/"{% if page.url contains "/apps" %} aria-current="page"{% endif %}>Apps</a></li>
+                <li><a href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">Resume</a></li>
+            </ul>
+        </nav>
+
+        <div class="license">
+            <p class="footer-owner">&copy; 2026 {{ site.name }}</p>
+            <p class="footer-credit">Adapted from Free-To-Engineer by <a href="https://lowinertia.com" target="_blank" rel="noopener noreferrer">lowinertia.com</a> (<a href="https://creativecommons.org/licenses/by/4.0/?ref=chooser-v1" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>)</p>
         </div>
-    </div>
-    <div class="license">
-        <p>Free-To-Engineer portfolio template © 2025 by lowinertia.com is licensed under <a href="https://creativecommons.org/licenses/by/4.0/?ref=chooser-v1">CC BY 4.0</a></p>
     </div>
 </footer>

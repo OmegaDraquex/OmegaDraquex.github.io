@@ -3,13 +3,13 @@
 .highlight table pre { margin: 0; padding: 0; }
 .highlight, .highlight .w {
   color: #e6edf3;
-  background-color: #161b22;
+  background-color: #14171c;
 }
 .highlight .k, .highlight .kd, .highlight .kn, .highlight .kp, .highlight .kr, .highlight .kt, .highlight .kv {
   color: #ff7b72;
 }
 .highlight .gr {
-  color: #e6edf3;
+  color: #ff7b72;
 }
 .highlight .gd {
   color: #ffdcd7;
@@ -66,23 +66,26 @@
 }
 
 .highlight {
-  margin-bottom: 1em;
-  padding: 12px;
-  border-radius: 6px;
-  border: 1px solid var(--card-border-color);
+  margin-bottom: 1.25rem;
+  padding: 14px 16px;
+  border-radius: var(--radius-md, 10px);
+  border: 1px solid var(--border-subtle, rgba(255, 255, 255, 0.08));
   overflow-x: auto;
+  font-family: var(--font-mono, monospace);
+  font-size: 0.875rem;
+  line-height: 1.6;
 }
 
-/* Light theme: GitHub Light syntax highlighting */
+/* Light theme: GitHub Light syntax highlighting (WCAG 2.2 AA verified) */
 [data-theme="light"] .highlight, [data-theme="light"] .highlight .w {
-  color: #24292f;
+  color: #14171c;
   background-color: #f6f8fa;
 }
 [data-theme="light"] .highlight .k, [data-theme="light"] .highlight .kd, [data-theme="light"] .highlight .kn, [data-theme="light"] .highlight .kp, [data-theme="light"] .highlight .kr, [data-theme="light"] .highlight .kt, [data-theme="light"] .highlight .kv {
   color: #cf222e;
 }
 [data-theme="light"] .highlight .gr {
-  color: #f6f8fa;
+  color: #cf222e;
 }
 [data-theme="light"] .highlight .gd {
   color: #82071e;
@@ -113,15 +116,23 @@
   color: #0a3069;
 }
 [data-theme="light"] .highlight .nd, [data-theme="light"] .highlight .nf, [data-theme="light"] .highlight .fm {
-  color: #8250df;
+  color: #6639ba;
 }
 [data-theme="light"] .highlight .err {
-  color: #f6f8fa;
-  background-color: #82071e;
+  color: #82071e;
+  background-color: #ffebe9;
 }
 [data-theme="light"] .highlight .c, [data-theme="light"] .highlight .ch, [data-theme="light"] .highlight .cd, [data-theme="light"] .highlight .cm, [data-theme="light"] .highlight .cp, [data-theme="light"] .highlight .cpf, [data-theme="light"] .highlight .c1, [data-theme="light"] .highlight .cs, [data-theme="light"] .highlight .gl, [data-theme="light"] .highlight .gt {
-  color: #6e7781;
+  color: #57606a;
 }
-[data-theme="light"] .highlight .ni, [data-theme="light"] .highlight .si, [data-theme="light"] .highlight .ge, [data-theme="light"] .highlight .gs {
-  color: #24292f;
+[data-theme="light"] .highlight .ni, [data-theme="light"] .highlight .si {
+  color: #14171c;
+}
+[data-theme="light"] .highlight .ge {
+  color: #14171c;
+  font-style: italic;
+}
+[data-theme="light"] .highlight .gs {
+  color: #14171c;
+  font-weight: bold;
 }

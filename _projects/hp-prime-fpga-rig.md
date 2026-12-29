@@ -7,7 +7,11 @@ order: 1
 featured: true
 skills:
   - Verilog HDL
-  - Gowin Tang Nano 9K FPGA
+  - Gowin Tang Nano 9K
+  - HDMI Video Pipeline
+card_thumb: /assets/thumbs/hp-prime-fpga-rig.webp
+redirect_from:
+  - /projects/hp-prime-fpga-rig/index/
 ---
 
 ## Write-up

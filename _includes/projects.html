@@ -1,57 +1,75 @@
-<!-- SECTION 3: project -->
-<section id="projects" class="project-grid-section">
-    <h2>Featured Hardware &amp; Embedded Projects</h2>
+<!-- Projects -->
+{% assign main_tag = include.heading_level | default: 'h2' %}
+{% assign feat_card_tag = 'h2' %}
+{% assign sub_tag = 'h2' %}
+{% assign sub_card_tag = 'h3' %}
+{% if main_tag == 'h2' %}
+    {% assign feat_card_tag = 'h3' %}
+    {% assign sub_tag = 'h3' %}
+    {% assign sub_card_tag = 'h4' %}
+{% endif %}
+
+<section id="projects" class="project-grid-section" aria-labelledby="projects-heading">
+    <{{ main_tag }} id="projects-heading">Featured Hardware &amp; Embedded Projects</{{ main_tag }}>
 
     {% assign ordered_projects = site.projects | sort: 'order' %}
+    {% assign feat_idx = 0 %}
     <div class="grid-container">
         {% for item in ordered_projects %}
             {% if item.featured %}
-            <a href="{{ item.url }}" class="project-link">
-                <div class="project-card">
-                    {% if item.card_image %}
-                    <div class="card-image">
-                        <img src="{{ item.card_image }}" alt="{{ item.title }} highlight image">
-                    </div>
-                    {% endif %}
-                    <div class="card-text">
-                        <h3 class="project-title">{{ item.title }}</h3>
-                        <div class="project-skills">
-                            {% for skill in item.skills %}
-                                <span class="skill">{{ skill }}</span>
-                            {% endfor %}
-                        </div>
-                        <p class="project-description">{{ item.description }}</p>
-                        <button class="read-more">Read more →</button>
-                    </div>
+            {% assign feat_idx = feat_idx | plus: 1 %}
+            <article class="project-card">
+                {% if item.card_thumb or item.card_image %}
+                <div class="card-image">
+                    <img src="{{ item.card_thumb | default: item.card_image }}" alt="{{ item.card_alt | default: '' }}" width="140" height="140"{% if feat_idx > 2 %} loading="lazy"{% elsif main_tag == 'h1' and feat_idx == 1 %} fetchpriority="high"{% endif %} decoding="async">
                 </div>
-            </a>
+                {% endif %}
+                <div class="card-text">
+                    <{{ feat_card_tag }} class="project-title">
+                        <a href="{{ item.url }}" class="project-link">
+                            <span>{{ item.title }}</span><span class="card-arrow" aria-hidden="true">→</span>
+                        </a>
+                    </{{ feat_card_tag }}>
+                    <p class="project-description">{{ item.description }}</p>
+                    {% if item.skills %}
+                    <ul class="project-skills" aria-label="Skills">
+                        {% for skill in item.skills limit: 3 %}
+                        <li class="skill">{{ skill }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                </div>
+            </article>
             {% endif %}
         {% endfor %}
     </div>
 
-    <h3 class="subsection-heading">Other Builds &amp; Lab Notes</h3>
-    <div class="grid-container">
+    <{{ sub_tag }} class="subsection-heading">Other Builds &amp; Lab Notes</{{ sub_tag }}>
+    <div class="grid-container grid-compact">
         {% for item in ordered_projects %}
             {% unless item.featured %}
-            <a href="{{ item.url }}" class="project-link">
-                <div class="project-card">
-                    {% if item.card_image %}
-                    <div class="card-image">
-                        <img src="{{ item.card_image }}" alt="{{ item.title }} highlight image">
-                    </div>
-                    {% endif %}
-                    <div class="card-text">
-                        <h3 class="project-title">{{ item.title }}</h3>
-                        <div class="project-skills">
-                            {% for skill in item.skills %}
-                                <span class="skill">{{ skill }}</span>
-                            {% endfor %}
-                        </div>
-                        <p class="project-description">{{ item.description }}</p>
-                        <button class="read-more">Read more →</button>
-                    </div>
+            <article class="project-card project-card-compact">
+                {% if item.card_thumb or item.card_image %}
+                <div class="card-image">
+                    <img src="{{ item.card_thumb | default: item.card_image }}" alt="{{ item.card_alt | default: '' }}" width="84" height="84" loading="lazy" decoding="async">
                 </div>
-            </a>
+                {% endif %}
+                <div class="card-text">
+                    <{{ sub_card_tag }} class="project-title">
+                        <a href="{{ item.url }}" class="project-link">
+                            <span>{{ item.title }}</span><span class="card-arrow" aria-hidden="true">→</span>
+                        </a>
+                    </{{ sub_card_tag }}>
+                    <p class="project-description">{{ item.description }}</p>
+                    {% if item.skills %}
+                    <ul class="project-skills" aria-label="Skills">
+                        {% for skill in item.skills limit: 3 %}
+                        <li class="skill">{{ skill }}</li>
+                        {% endfor %}
+                    </ul>
+                    {% endif %}
+                </div>
+            </article>
             {% endunless %}
         {% endfor %}
     </div>

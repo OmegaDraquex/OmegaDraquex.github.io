@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Bed-Occupancy Sensor & Wake Accountability
-description: Non-intrusive under-mattress force-sensitive resistor (FSR) and ESP32 ADC occupancy sensor with software debouncing and SolidWorks-modeled pressure puck.
+description: Under-mattress FSR and ESP32 ADC occupancy sensor with software debouncing and a SolidWorks-modeled pressure puck.
 card_image: /assets/bedsensormain.jpg
 order: 5
 featured: true
@@ -10,6 +10,9 @@ skills:
   - Analog Sensor
   - SolidWorks CAD
   - Muse Gadgets SDK
+card_thumb: /assets/thumbs/bed-occupancy-sensor.webp
+redirect_from:
+  - /projects/bed-occupancy-sensor/index/
 ---
 
 ## Description

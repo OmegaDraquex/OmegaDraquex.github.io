@@ -12,6 +12,9 @@ skills:
   - Custom Dashboard Displays
   - 3D-Printed Tooling
   - Virtualization
+card_thumb: /assets/thumbs/shop-and-auto.webp
+redirect_from:
+  - /projects/shop-and-auto/index/
 ---
 
 ## Description

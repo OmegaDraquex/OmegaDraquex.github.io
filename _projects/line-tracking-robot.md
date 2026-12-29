@@ -1,15 +1,18 @@
 ---
 layout: post
 title: Autonomous Navigation Robot Car
-description: Bare-metal TI MSP430 firmware and multi-sensor navigation platform (VL53L0X ToF, PMW3901 optical flow, 9-DOF IMU) with automated motor calibration and ESP32 WiFi telemetry.
+description: Bare-metal TI MSP430 firmware and multi-sensor navigation (ToF, optical flow, 9-DOF IMU) with auto motor calibration and ESP32 telemetry.
 card_image: /assets/306front.jpg
 order: 2
 featured: true
 skills:
   - MSP430 Bare-Metal C
-  - 9-DOF IMU & ToF / Optical Flow
+  - IMU / ToF / Optical Flow
   - ESP32 Telemetry
   - SMD Soldering & Rework
+card_thumb: /assets/thumbs/line-tracking-robot.webp
+redirect_from:
+  - /projects/line-tracking-robot/index/
 ---
 
 ## Description

@@ -1,45 +1,36 @@
-<!-- _includes/nav.html -->
-<nav>
+<nav aria-label="Primary">
     <div class="left">
-        <a href="/"><img class="nav-mini-me" src="/assets/cutephotoofa3dprintedmulticolorfigurineofmenexttoandthesameheightasaAAbattery.jpg" alt="Mini-me figurine icon">{{site.name}}</a>
+        <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>
+            <img class="nav-mini-me" src="/assets/thumbs/nav-mini-me.webp" alt="" aria-hidden="true" width="34" height="34" decoding="async">
+            <span>{{ site.name }}</span>
+        </a>
     </div>
 
     <div class="nav-right-group">
         <!-- Desktop Menu -->
         <div class="right desktop-nav">
-            <a href="/">
-                <span>Home</span>
-            </a>
-            <a href="/projects/">
-                <span>Projects</span>
-            </a>
-            <a href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">
-                <span>Resume</span>
-            </a>
+            <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
+            <a href="/projects/"{% if page.url == "/projects/" %} aria-current="page"{% elsif page.url contains "/projects/" %} class="is-section-active"{% endif %}>Projects</a>
+            <a href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">Resume</a>
         </div>
 
-        <!-- Theme Toggle (visible on desktop & mobile) -->
-        <button type="button" class="theme-toggle" aria-label="Switch to light mode" title="Switch to light mode">
-            <i class="fa-solid fa-sun icon-sun" aria-hidden="true"></i>
-            <i class="fa-solid fa-moon icon-moon" aria-hidden="true"></i>
+        <!-- Theme Toggle -->
+        <button type="button" class="theme-toggle" aria-label="Switch color theme" title="Switch color theme">
+            <span class="icon-sun">{% include icon.html name="sun" size=18 %}</span>
+            <span class="icon-moon">{% include icon.html name="moon" size=18 %}</span>
         </button>
 
         <!-- Mobile Menu Button -->
-        <button type="button" class="menu-toggle" aria-label="Toggle menu">
-            <i class="fa fa-bars fa-2x"></i>
+        <button type="button" class="menu-toggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-nav">
+            <span class="icon-menu">{% include icon.html name="menu" size=20 %}</span>
+            <span class="icon-close">{% include icon.html name="close" size=20 %}</span>
         </button>
     </div>
 
     <!-- Mobile Menu -->
-    <div class="mobile-nav">
-        <a href="/">
-            <span>Home</span>
-        </a>
-        <a href="/projects/">
-            <span>Projects</span>
-        </a>
-        <a href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">
-            <span>Resume</span>
-        </a>
+    <div id="mobile-nav" class="mobile-nav" hidden>
+        <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Home</a>
+        <a href="/projects/"{% if page.url == "/projects/" %} aria-current="page"{% elsif page.url contains "/projects/" %} class="is-section-active"{% endif %}>Projects</a>
+        <a href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">Resume</a>
     </div>
 </nav>

@@ -1,11 +1,26 @@
-
-<div class="youtube-container" style="--max-width: {{ include.width | default: '560px' }}">
+{%- if include.title -%}
+  {%- assign yt_title = include.title -%}
+{%- else -%}
+  {%- assign yt_title = page.title | append: ' demo video' -%}
+{%- endif -%}
+<div class="youtube-container" style="--max-width: {{ include.width | default: '640px' }}">
     <div class="youtube-aspect-ratio">
-        <iframe 
-            src="https://www.youtube.com/embed/{{ include.id }}{% if include.autoplay == 'true' %}?autoplay=1&mute=1{% elsif include.autoplay == 'false' %}?mute=1{% endif %}"
-            frameborder="0"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-            allowfullscreen>
-        </iframe>
+        <button
+            type="button"
+            class="yt-facade"
+            data-yt-id="{{ include.id }}"
+            data-yt-title="{{ yt_title | escape }}"
+            aria-label="Play video: {{ yt_title | escape }}"
+        >
+            <img
+                src="https://i.ytimg.com/vi/{{ include.id }}/hqdefault.jpg"
+                alt=""
+                loading="lazy"
+                decoding="async"
+            >
+            <span class="yt-play-badge" aria-hidden="true">
+                {% include icon.html name="play" size=24 %}
+            </span>
+        </button>
     </div>
 </div>

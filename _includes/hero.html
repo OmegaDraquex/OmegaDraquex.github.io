@@ -1,95 +1,40 @@
-
-<!-- SECTION 1: Hero -->
-<section class="hero-section">
+<!-- Hero -->
+<section class="hero-section" aria-labelledby="hero-heading">
     <div class="group">
         <div class="text">
-            <h2>
-                I'm {{ site.name | split: ' ' | first }} 
-                {% if site.external-links %}
-                <span class="external-links">
-                    {% assign platforms = "linkedin,x-twitter,github,stackoverflow,discord,medium,threads,bluesky,instagram,youtube" | split: "," %}
-                    {% for platform in platforms %}
-                        {% if site.external-links[platform] %}
-                            {% case platform %}
-                            {% when 'linkedin' %}
-                            <a href="https://www.linkedin.com/in/{{ site.external-links[platform] }}/" target="_blank">
-                                <i class="fa-brands fa-linkedin"></i>
-                            </a>
-                        
-                            {% when 'github' %}
-                                <a href="https://github.com/{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-github"></i>
-                                </a>
-                            
-                            {% when 'stackoverflow' %}
-                                <a href="https://stackoverflow.com/users/{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-stack-overflow"></i>
-                                </a>
-                            
-                            {% when 'discord' %}
-                                <a href="https://discord.com/users/{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-discord"></i>
-                                </a>
-                            
-                            {% when 'medium' %}
-                                <a href="https://medium.com/@{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-medium"></i>
-                                </a>
-                            
-                            {% when 'x-twitter' %}
-                                <a href="https://x.com/{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-x-twitter"></i>
-                                </a>
-                            
-                            {% when 'threads' %}
-                                <a href="https://threads.net/@{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-threads"></i>
-                                </a>
-                            
-                            {% when 'bluesky' %}
-                                <a href="https://bsky.app/profile/{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-solid fa-cloud"></i>
-                                </a>
-                            
-                            {% when 'instagram' %}
-                                <a href="https://instagram.com/{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-instagram"></i>
-                                </a>
-                            
-                            {% when 'youtube' %}
-                                <a href="https://youtube.com/@{{ site.external-links[platform] }}/" target="_blank">
-                                    <i class="fa-brands fa-youtube"></i>
-                                </a>
+            <h1 id="hero-heading">I'm {{ site.name | split: ' ' | first }}</h1>
+            <p class="hero-headline">{{ site.headline }}</p>
+            <p class="hero-bio">{{ site.description }}</p>
 
-                            {% endcase %}
-                        {% endif %}
-                    {% endfor %}
-                </span>
-                {% endif %}
-            </h2>
-            
-            <h3> {{site.headline}} </h3>
-            <p> {{site.description}}</p>
-            <div class="links">
-                <a href="#projects">
-                    <i class="fa-solid fa-pen"></i>
-                    <span>Projects</span>
+            <div class="hero-actions">
+                <a class="btn-primary" href="{{ site.resume-url }}" target="_blank" rel="noopener noreferrer">
+                    {% include icon.html name="file-text" size=17 %}
+                    <span>View Resume (PDF)</span>
                 </a>
-                <a href="#skills">
-                    <i class="fa-solid fa-hammer"></i>
-                    <span>Skills</span>
-                </a>
-                <a href="#contact">
-                    <i class="fa-solid fa-envelope"></i>
+                <a class="btn-secondary" href="#contact">
+                    {% include icon.html name="mail" size=17 %}
                     <span>Contact Me</span>
                 </a>
+
+                {% if site.external-links %}
+                <div class="external-links" role="group" aria-label="Social profiles">
+                    {% if site.external-links.linkedin %}
+                    <a href="https://www.linkedin.com/in/{{ site.external-links.linkedin }}/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile (opens in new tab)">
+                        {% include icon.html name="linkedin" size=20 %}
+                    </a>
+                    {% endif %}
+                    {% if site.external-links.github %}
+                    <a href="https://github.com/{{ site.external-links.github }}/" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile (opens in new tab)">
+                        {% include icon.html name="github" size=20 %}
+                    </a>
+                    {% endif %}
+                </div>
+                {% endif %}
             </div>
-            
         </div>
+
         <div class="headshot">
-            <img src= {{site.profile_image}} alt="{{ site.name }} headshot">
+            <img src="{{ site.profile_image }}" alt="Portrait of {{ site.name }}" width="260" height="260" fetchpriority="high" decoding="async">
         </div>
     </div>
-    
 </section>
-

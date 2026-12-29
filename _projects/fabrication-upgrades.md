@@ -1,18 +1,21 @@
 ---
 layout: post
 title: Printer & Fabrication Upgrades
-description: A collection of projects involving maker equipment, such as my 3D Printer and other equipment I have worked on.
+description: KiCad-to-NeoDen pick-and-place CSV tooling, SMT workflow automation, and enclosure, vibration, and VOC upgrades for FDM 3D printing.
 card_image: /assets/digitalcalipersmeasuringneodengearrod.jpg
 order: 3
 featured: true
 skills:
-  - KiCad-to-NeoDen CSV Automation
-  - Pick-and-Place Workflow Automation
+  - KiCad-to-NeoDen CSV
+  - Pick-and-Place Automation
   - SMT Assembly
   - SolidWorks CAD
   - FDM 3D Printing
   - TPU Flexible Printing
   - Mechanical Troubleshooting
+card_thumb: /assets/thumbs/fabrication-upgrades.webp
+redirect_from:
+  - /projects/fabrication-upgrades/index/
 ---
 
 ## Description
